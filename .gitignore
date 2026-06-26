@@ -1,0 +1,22 @@
+# Build Outputs
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# กรณีใช้ Visual Studio
+.vs/
+*.csproj.user
+
+# ขยะจากระบบปฏิบัติการ
+.DS_Store
+Thumbs.db
+
+# ส่วนเสริมของ .NET
+*.db
+*.sqlite
+*.sdf
+*.suo
+*.pidb
+*.log
